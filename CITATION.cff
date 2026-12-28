@@ -12,6 +12,18 @@ authors:
     city: "Miami"
     country: "US"
 url: "https://purityforgelabs.com/coas/"
+doi: "10.5281/zenodo.25706730"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25706730"
+  - type: url
+    value: "https://doi.org/10.5281/zenodo.25706730"
+  - type: url
+    value: "https://purityforgelabs.com/peptide-coa-dataset/"
+  - type: url
+    value: "https://purityforgelabs.com/peptide-price-per-measured-mg/"
+  - type: url
+    value: "https://purityforgelabs.com/peptide-coa-pdf-sha256-checksum/"
 keywords:
   - certificate of analysis
   - COA

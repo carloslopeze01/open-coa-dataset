@@ -2,6 +2,16 @@
 
 Version 2026.12.27. Snapshot of the 11 lot reports published at https://purityforgelabs.com/coas/ on December 27, 2026.
 
+## Citation
+
+This release is archived on Zenodo under DOI [10.5281/zenodo.25706730](https://doi.org/10.5281/zenodo.25706730) ([Zenodo record 25706730](https://zenodo.org/records/25706730)).
+
+Related Purity Forge Labs pages:
+
+- Open dataset and citation: https://purityforgelabs.com/peptide-coa-dataset/
+- Price per measured milligram: https://purityforgelabs.com/peptide-price-per-measured-mg/
+- COA PDF SHA-256 checksums: https://purityforgelabs.com/peptide-coa-pdf-sha256-checksum/
+
 This dataset transcribes the third-party certificates of analysis (COAs) for every product Purity Forge Labs currently lists. Seven lots were tested by Freedom Diagnostics and four by ILS Laboratories. Every value below was read from the original laboratory PDF, and each record links that PDF, its SHA-256 checksum, and the issuing laboratory's own verification page.
 
 > **Research Use Only.** All products and records in this dataset are for laboratory research use only. Not for human or veterinary use. Not for human consumption.
