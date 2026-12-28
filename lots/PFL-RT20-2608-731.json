@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Purity Forge Labs lot record PFL-RT20-2608-731 (Retatrutide)",
+  "isPartOf": {
+    "@id": "https://purityforgelabs.com/coas/#dataset"
+  },
+  "version": "2026.12.27",
+  "research_use_statement": "Research Use Only. Not for human or veterinary use. Not for human consumption.",
+  "record": {
+    "sku": "PF-RETA-20MG",
+    "product_name": "Retatrutide",
+    "product_url": "https://purityforgelabs.com/product/retatrutide/",
+    "nominal_mass": "20 mg",
+    "nominal_mass_mg_total": 20,
+    "is_blend": false,
+    "components": [
+      {
+        "component": "Retatrutide",
+        "nominal_mass_mg": 20,
+        "measured_fill_mass_mg": 21.25,
+        "measured_fill_pct_of_nominal": 106.25,
+        "measured_fill_pct_of_nominal_display": "106.25%",
+        "cas_number": null,
+        "cas_status": "not_listed",
+        "pubchem_cid": null,
+        "pubchem_cid_status": "not_listed",
+        "reference_note": "No CAS number is confirmed for retatrutide as identified on this certificate. PubChem records found under the retatrutide name are titled as the sodium salt or as impurities."
+      }
+    ],
+    "cas_number": null,
+    "pubchem_cid": null,
+    "lot_number": "PFL-RT20-2608-731",
+    "lot_record_file": "lots/PFL-RT20-2608-731.json",
+    "testing_laboratory": "ILS Laboratories",
+    "laboratory_report_id": "COA-2026-Z9TOA1",
+    "verification_code_type": "Access Code",
+    "verification_code": "RD5RL2DH",
+    "verification_url": "https://portal.ils-lab.com/verify/mBXip8mx5nCZtY5R",
+    "verification_portal": "https://portal.ils-lab.com/",
+    "analysis_date": "2026-09-28",
+    "report_date": "2026-09-28",
+    "report_date_label": "Issued",
+    "reported_identity": "Retatrutide",
+    "identity_method": "HPLC retention-time comparison with a reference standard (HPLC-RTM)",
+    "purity_method": "RP-HPLC area normalization at 214 nm",
+    "analytical_method_summary": "RP-HPLC 214 nm + 50 ng/mL fentanyl immunoassay",
+    "reported_appearance": "Good",
+    "fentanyl_screen": {
+      "on_report": true,
+      "method": "Immunoassay, 50 ng/mL cutoff",
+      "result": "Not Detected"
+    },
+    "tested_parameters": [
+      "identity (HPLC retention-time match)",
+      "peptide purity (RP-HPLC, 214 nm)",
+      "net peptide content (mg)",
+      "fentanyl screen (immunoassay, 50 ng/mL cutoff)"
+    ],
+    "rp_hplc_purity_pct": 99.64,
+    "rp_hplc_purity_display": "99.64%",
+    "purity_basis": "reported for the sample",
+    "measured_vial_fill_mass_mg": 21.25,
+    "measured_vial_fill_pct_of_nominal": 106.25,
+    "measured_vial_fill_pct_of_nominal_display": "106.25%",
+    "measured_vial_fill_basis": "reported net content",
+    "not_tested_in_current_panel": [
+      "endotoxin",
+      "sterility",
+      "heavy_metals",
+      "residual_solvents",
+      "karl_fischer_moisture",
+      "counter_ion_quantitation"
+    ],
+    "coa_pdf_url": "https://purityforgelabs.com/wp-content/uploads/pfl-coas-20260912/ils-retatrutide-20mg-PFL-RT20-2608-731-COA-2026-Z9TOA1.pdf",
+    "coa_pdf_sha256": "261b9817f9b2d7ccfb95f61a08c0401f1dca48fb11202e141c1e63fafd69eac6",
+    "coa_summary_url": "https://purityforgelabs.com/coa-report/?c=Retatrutide&b=PFL-RT20-2608-731"
+  }
+}

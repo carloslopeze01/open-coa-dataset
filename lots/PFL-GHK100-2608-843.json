@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Purity Forge Labs lot record PFL-GHK100-2608-843 (GHK-Cu)",
+  "isPartOf": {
+    "@id": "https://purityforgelabs.com/coas/#dataset"
+  },
+  "version": "2026.12.27",
+  "research_use_statement": "Research Use Only. Not for human or veterinary use. Not for human consumption.",
+  "record": {
+    "sku": "PF-GHKCU-100MG",
+    "product_name": "GHK-Cu",
+    "product_url": "https://purityforgelabs.com/product/ghk-cu/",
+    "nominal_mass": "100 mg",
+    "nominal_mass_mg_total": 100,
+    "is_blend": false,
+    "components": [
+      {
+        "component": "GHK-Cu",
+        "nominal_mass_mg": 100,
+        "measured_fill_mass_mg": 105.37,
+        "measured_fill_pct_of_nominal": 105.37,
+        "measured_fill_pct_of_nominal_display": "105.37%",
+        "cas_number": "89030-95-5",
+        "cas_status": "confirmed",
+        "pubchem_cid": 71587328,
+        "pubchem_cid_status": "confirmed",
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/71587328"
+      }
+    ],
+    "cas_number": "89030-95-5",
+    "pubchem_cid": 71587328,
+    "lot_number": "PFL-GHK100-2608-843",
+    "lot_record_file": "lots/PFL-GHK100-2608-843.json",
+    "testing_laboratory": "ILS Laboratories",
+    "laboratory_report_id": "COA-2026-UXLX8F",
+    "verification_code_type": "Access Code",
+    "verification_code": "P33HK8CM",
+    "verification_url": "https://portal.ils-lab.com/verify/s-n9VFZxrI43gBoi",
+    "verification_portal": "https://portal.ils-lab.com/",
+    "analysis_date": "2026-08-31",
+    "report_date": "2026-09-01",
+    "report_date_label": "Issued",
+    "reported_identity": "GHK-Cu",
+    "identity_method": "HPLC retention-time comparison with a reference standard (HPLC-RTM)",
+    "purity_method": "RP-HPLC area normalization at 214 nm",
+    "analytical_method_summary": "RP-HPLC 214 nm + 50 ng/mL fentanyl immunoassay",
+    "reported_appearance": "Good",
+    "fentanyl_screen": {
+      "on_report": true,
+      "method": "Immunoassay, 50 ng/mL cutoff",
+      "result": "Not Detected"
+    },
+    "tested_parameters": [
+      "identity (HPLC retention-time match)",
+      "peptide purity (RP-HPLC, 214 nm)",
+      "net peptide content (mg)",
+      "fentanyl screen (immunoassay, 50 ng/mL cutoff)"
+    ],
+    "rp_hplc_purity_pct": 99.47,
+    "rp_hplc_purity_display": "99.47%",
+    "purity_basis": "reported for the sample",
+    "measured_vial_fill_mass_mg": 105.37,
+    "measured_vial_fill_pct_of_nominal": 105.37,
+    "measured_vial_fill_pct_of_nominal_display": "105.37%",
+    "measured_vial_fill_basis": "reported net content",
+    "not_tested_in_current_panel": [
+      "endotoxin",
+      "sterility",
+      "heavy_metals",
+      "residual_solvents",
+      "karl_fischer_moisture",
+      "counter_ion_quantitation"
+    ],
+    "coa_pdf_url": "https://purityforgelabs.com/wp-content/uploads/pfl-coas-20260912/PFL-GHK100-2608-843-ILS-COA.pdf",
+    "coa_pdf_sha256": "2bea6e949a9d50f18bc76a9a8282efdfcfd74da201f1e28eaad44a9a679b1825",
+    "coa_summary_url": "https://purityforgelabs.com/coa-report/?c=GHK-Cu&b=PFL-GHK100-2608-843"
+  }
+}

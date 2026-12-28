@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Purity Forge Labs lot record PFL-BPC10-2609-775 (BPC-157)",
+  "isPartOf": {
+    "@id": "https://purityforgelabs.com/coas/#dataset"
+  },
+  "version": "2026.12.27",
+  "research_use_statement": "Research Use Only. Not for human or veterinary use. Not for human consumption.",
+  "record": {
+    "sku": "PF-BPC157-10MG",
+    "product_name": "BPC-157",
+    "product_url": "https://purityforgelabs.com/product/bpc-157/",
+    "nominal_mass": "10 mg",
+    "nominal_mass_mg_total": 10,
+    "is_blend": false,
+    "components": [
+      {
+        "component": "BPC-157",
+        "nominal_mass_mg": 10,
+        "measured_fill_mass_mg": 10.85,
+        "measured_fill_pct_of_nominal": 108.5,
+        "measured_fill_pct_of_nominal_display": "108.50%",
+        "cas_number": "137525-51-0",
+        "cas_status": "confirmed",
+        "pubchem_cid": 9941957,
+        "pubchem_cid_status": "confirmed",
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/9941957"
+      }
+    ],
+    "cas_number": "137525-51-0",
+    "pubchem_cid": 9941957,
+    "lot_number": "PFL-BPC10-2609-775",
+    "lot_record_file": "lots/PFL-BPC10-2609-775.json",
+    "testing_laboratory": "Freedom Diagnostics",
+    "laboratory_report_id": "Puri2609100315",
+    "accession_number": "2609100315",
+    "verification_code_type": "Search Code",
+    "verification_code": "Puri2609100315",
+    "verification_url": "https://freedomdiagnosticstesting.com/search-for-your-coa-based-on-the-unique-accession-number/?code=Puri2609100315",
+    "verification_portal": "https://freedomdiagnosticstesting.com/search-for-your-coa-based-on-the-unique-accession-number/",
+    "sample_received_date": "2026-09-10",
+    "report_date": "2026-09-11",
+    "report_date_label": "Reported",
+    "reported_identity": "BPC-157",
+    "identity_method": "LC-MS",
+    "purity_method": "HPLC-UV",
+    "analytical_method_summary": "RP-HPLC + LC-MS",
+    "reported_appearance": "White Lyophilized Powder",
+    "fentanyl_screen": {
+      "on_report": false,
+      "result": null,
+      "note": "The Freedom Diagnostics report has no fentanyl screen row. An absent row is not a negative result."
+    },
+    "tested_parameters": [
+      "identity (LC-MS)",
+      "purity (HPLC-UV)",
+      "net content (mg)",
+      "appearance"
+    ],
+    "rp_hplc_purity_pct": 99.83,
+    "rp_hplc_purity_display": "99.83%",
+    "purity_basis": "reported for the sample",
+    "measured_vial_fill_mass_mg": 10.85,
+    "measured_vial_fill_pct_of_nominal": 108.5,
+    "measured_vial_fill_pct_of_nominal_display": "108.50%",
+    "measured_vial_fill_basis": "reported net content",
+    "not_tested_in_current_panel": [
+      "endotoxin",
+      "sterility",
+      "heavy_metals",
+      "residual_solvents",
+      "karl_fischer_moisture",
+      "counter_ion_quantitation"
+    ],
+    "coa_pdf_url": "https://purityforgelabs.com/wp-content/uploads/pfl-coas-20260912/PFL-BPC10-2609-775-Freedom-COA.pdf",
+    "coa_pdf_sha256": "19c91a48d909061beded2c28320e90bb2da5e338f1d9e01c59a8b83675629915",
+    "coa_summary_url": "https://purityforgelabs.com/coa-report/?c=BPC-157&b=PFL-BPC10-2609-775"
+  }
+}

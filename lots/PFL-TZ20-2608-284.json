@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Purity Forge Labs lot record PFL-TZ20-2608-284 (Tirzepatide)",
+  "isPartOf": {
+    "@id": "https://purityforgelabs.com/coas/#dataset"
+  },
+  "version": "2026.12.27",
+  "research_use_statement": "Research Use Only. Not for human or veterinary use. Not for human consumption.",
+  "record": {
+    "sku": "PF-TIRZ-20MG",
+    "product_name": "Tirzepatide",
+    "product_url": "https://purityforgelabs.com/product/tirzepatide/",
+    "nominal_mass": "20 mg",
+    "nominal_mass_mg_total": 20,
+    "is_blend": false,
+    "components": [
+      {
+        "component": "Tirzepatide",
+        "nominal_mass_mg": 20,
+        "measured_fill_mass_mg": 20.49,
+        "measured_fill_pct_of_nominal": 102.45,
+        "measured_fill_pct_of_nominal_display": "102.45%",
+        "cas_number": "2023788-19-2",
+        "cas_status": "confirmed",
+        "pubchem_cid": null,
+        "pubchem_cid_status": "no_single_cid_assigned",
+        "reference_note": "Five PubChem records carry CAS 2023788-19-2 (CIDs 166567236, 168009818, 163285897, 166639051, 172915556); no single CID is assigned."
+      }
+    ],
+    "cas_number": "2023788-19-2",
+    "pubchem_cid": null,
+    "lot_number": "PFL-TZ20-2608-284",
+    "lot_record_file": "lots/PFL-TZ20-2608-284.json",
+    "testing_laboratory": "ILS Laboratories",
+    "laboratory_report_id": "COA-2026-AIHQEI",
+    "verification_code_type": "Access Code",
+    "verification_code": "PPNHZY77",
+    "verification_url": "https://portal.ils-lab.com/verify/UsBDy2QRSH-BLBbO",
+    "verification_portal": "https://portal.ils-lab.com/",
+    "analysis_date": "2026-08-29",
+    "report_date": "2026-08-29",
+    "report_date_label": "Issued",
+    "reported_identity": "Tirzepatide",
+    "identity_method": "HPLC retention-time comparison with a reference standard (HPLC-RTM)",
+    "purity_method": "RP-HPLC area normalization at 214 nm",
+    "analytical_method_summary": "RP-HPLC 214 nm + 50 ng/mL fentanyl immunoassay",
+    "reported_appearance": "Good",
+    "fentanyl_screen": {
+      "on_report": true,
+      "method": "Immunoassay, 50 ng/mL cutoff",
+      "result": "Not Detected"
+    },
+    "tested_parameters": [
+      "identity (HPLC retention-time match)",
+      "peptide purity (RP-HPLC, 214 nm)",
+      "net peptide content (mg)",
+      "fentanyl screen (immunoassay, 50 ng/mL cutoff)"
+    ],
+    "rp_hplc_purity_pct": 99.8,
+    "rp_hplc_purity_display": "99.80%",
+    "purity_basis": "reported for the sample",
+    "measured_vial_fill_mass_mg": 20.49,
+    "measured_vial_fill_pct_of_nominal": 102.45,
+    "measured_vial_fill_pct_of_nominal_display": "102.45%",
+    "measured_vial_fill_basis": "reported net content",
+    "not_tested_in_current_panel": [
+      "endotoxin",
+      "sterility",
+      "heavy_metals",
+      "residual_solvents",
+      "karl_fischer_moisture",
+      "counter_ion_quantitation"
+    ],
+    "coa_pdf_url": "https://purityforgelabs.com/wp-content/uploads/pfl-coas-20260912/PFL-TZ20-2608-284-ILS-COA.pdf",
+    "coa_pdf_sha256": "0dc8219014ad3af7de3994df45182689afcd44e4e0d682f884bd835b279df24a",
+    "coa_summary_url": "https://purityforgelabs.com/coa-report/?c=Tirzepatide&b=PFL-TZ20-2608-284"
+  }
+}

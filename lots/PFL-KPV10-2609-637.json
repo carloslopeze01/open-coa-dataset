@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Purity Forge Labs lot record PFL-KPV10-2609-637 (KPV)",
+  "isPartOf": {
+    "@id": "https://purityforgelabs.com/coas/#dataset"
+  },
+  "version": "2026.12.27",
+  "research_use_statement": "Research Use Only. Not for human or veterinary use. Not for human consumption.",
+  "record": {
+    "sku": "PF-KPV-10MG",
+    "product_name": "KPV",
+    "product_url": "https://purityforgelabs.com/product/kpv/",
+    "nominal_mass": "10 mg",
+    "nominal_mass_mg_total": 10,
+    "is_blend": false,
+    "components": [
+      {
+        "component": "KPV",
+        "nominal_mass_mg": 10,
+        "measured_fill_mass_mg": 10.58,
+        "measured_fill_pct_of_nominal": 105.8,
+        "measured_fill_pct_of_nominal_display": "105.80%",
+        "cas_number": "67727-97-3",
+        "cas_status": "confirmed",
+        "pubchem_cid": 125672,
+        "pubchem_cid_status": "confirmed",
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/125672"
+      }
+    ],
+    "cas_number": "67727-97-3",
+    "pubchem_cid": 125672,
+    "lot_number": "PFL-KPV10-2609-637",
+    "lot_record_file": "lots/PFL-KPV10-2609-637.json",
+    "testing_laboratory": "Freedom Diagnostics",
+    "laboratory_report_id": "Puri2609100314",
+    "accession_number": "2609100314",
+    "verification_code_type": "Search Code",
+    "verification_code": "Puri2609100314",
+    "verification_url": "https://freedomdiagnosticstesting.com/search-for-your-coa-based-on-the-unique-accession-number/?code=Puri2609100314",
+    "verification_portal": "https://freedomdiagnosticstesting.com/search-for-your-coa-based-on-the-unique-accession-number/",
+    "sample_received_date": "2026-09-10",
+    "report_date": "2026-09-11",
+    "report_date_label": "Reported",
+    "reported_identity": "KPV",
+    "identity_method": "LC-MS",
+    "purity_method": "HPLC-UV",
+    "analytical_method_summary": "RP-HPLC + LC-MS",
+    "reported_appearance": "White Lyophilized Powder",
+    "fentanyl_screen": {
+      "on_report": false,
+      "result": null,
+      "note": "The Freedom Diagnostics report has no fentanyl screen row. An absent row is not a negative result."
+    },
+    "tested_parameters": [
+      "identity (LC-MS)",
+      "purity (HPLC-UV)",
+      "net content (mg)",
+      "appearance"
+    ],
+    "rp_hplc_purity_pct": 99.59,
+    "rp_hplc_purity_display": "99.59%",
+    "purity_basis": "reported for the sample",
+    "measured_vial_fill_mass_mg": 10.58,
+    "measured_vial_fill_pct_of_nominal": 105.8,
+    "measured_vial_fill_pct_of_nominal_display": "105.80%",
+    "measured_vial_fill_basis": "reported net content",
+    "not_tested_in_current_panel": [
+      "endotoxin",
+      "sterility",
+      "heavy_metals",
+      "residual_solvents",
+      "karl_fischer_moisture",
+      "counter_ion_quantitation"
+    ],
+    "coa_pdf_url": "https://purityforgelabs.com/wp-content/uploads/pfl-coas-20260912/PFL-KPV10-2609-637-Freedom-COA.pdf",
+    "coa_pdf_sha256": "efa54f8542e6fb7ffc9fdd9b26abbbcdc9638313330a8b3832e335efd97e6844",
+    "coa_summary_url": "https://purityforgelabs.com/coa-report/?c=KPV&b=PFL-KPV10-2609-637"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Purity Forge Labs lot record PFL-NAD1000-2609-356 (NAD+)",
+  "isPartOf": {
+    "@id": "https://purityforgelabs.com/coas/#dataset"
+  },
+  "version": "2026.12.27",
+  "research_use_statement": "Research Use Only. Not for human or veterinary use. Not for human consumption.",
+  "record": {
+    "sku": "PF-NAD-1000MG",
+    "product_name": "NAD+",
+    "product_url": "https://purityforgelabs.com/product/nad/",
+    "nominal_mass": "1000 mg",
+    "nominal_mass_mg_total": 1000,
+    "is_blend": false,
+    "components": [
+      {
+        "component": "NAD+",
+        "nominal_mass_mg": 1000,
+        "measured_fill_mass_mg": 1080.74,
+        "measured_fill_pct_of_nominal": 108.07,
+        "measured_fill_pct_of_nominal_display": "108.07%",
+        "cas_number": "53-84-9",
+        "cas_status": "confirmed",
+        "pubchem_cid": 5892,
+        "pubchem_cid_status": "confirmed",
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5892"
+      }
+    ],
+    "cas_number": "53-84-9",
+    "pubchem_cid": 5892,
+    "lot_number": "PFL-NAD1000-2609-356",
+    "lot_record_file": "lots/PFL-NAD1000-2609-356.json",
+    "testing_laboratory": "Freedom Diagnostics",
+    "laboratory_report_id": "Puri2609100311",
+    "accession_number": "2609100311",
+    "verification_code_type": "Search Code",
+    "verification_code": "Puri2609100311",
+    "verification_url": "https://freedomdiagnosticstesting.com/search-for-your-coa-based-on-the-unique-accession-number/?code=Puri2609100311",
+    "verification_portal": "https://freedomdiagnosticstesting.com/search-for-your-coa-based-on-the-unique-accession-number/",
+    "sample_received_date": "2026-09-10",
+    "report_date": "2026-09-11",
+    "report_date_label": "Reported",
+    "reported_identity": "NAD+",
+    "identity_method": "LC-MS",
+    "purity_method": "HPLC-UV",
+    "analytical_method_summary": "RP-HPLC + LC-MS",
+    "reported_appearance": "White Lyophilized Powder",
+    "fentanyl_screen": {
+      "on_report": false,
+      "result": null,
+      "note": "The Freedom Diagnostics report has no fentanyl screen row. An absent row is not a negative result."
+    },
+    "tested_parameters": [
+      "identity (LC-MS)",
+      "purity (HPLC-UV)",
+      "net content (mg)",
+      "appearance"
+    ],
+    "rp_hplc_purity_pct": 99.95,
+    "rp_hplc_purity_display": "99.95%",
+    "purity_basis": "reported for the sample",
+    "measured_vial_fill_mass_mg": 1080.74,
+    "measured_vial_fill_pct_of_nominal": 108.07,
+    "measured_vial_fill_pct_of_nominal_display": "108.07%",
+    "measured_vial_fill_basis": "reported net content",
+    "not_tested_in_current_panel": [
+      "endotoxin",
+      "sterility",
+      "heavy_metals",
+      "residual_solvents",
+      "karl_fischer_moisture",
+      "counter_ion_quantitation"
+    ],
+    "coa_pdf_url": "https://purityforgelabs.com/wp-content/uploads/pfl-coas-20260912/PFL-NAD1000-2609-356-Freedom-COA.pdf",
+    "coa_pdf_sha256": "8717a89ea558ea7cbeec3a5e75a923b5b6d231e8ea237249fd6dac2b4d5ef0f7",
+    "coa_summary_url": "https://purityforgelabs.com/coa-report/?c=NAD%2B&b=PFL-NAD1000-2609-356"
+  }
+}

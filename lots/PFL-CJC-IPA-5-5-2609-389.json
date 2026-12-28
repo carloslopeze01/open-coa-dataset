@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Purity Forge Labs lot record PFL-CJC/IPA/5/5-2609-389 (CJC-1295 (Without DAC) + Ipamorelin Blend)",
+  "isPartOf": {
+    "@id": "https://purityforgelabs.com/coas/#dataset"
+  },
+  "version": "2026.12.27",
+  "research_use_statement": "Research Use Only. Not for human or veterinary use. Not for human consumption.",
+  "record": {
+    "sku": "PF-CJCIPA-5MG-5MG",
+    "product_name": "CJC-1295 (Without DAC) + Ipamorelin Blend",
+    "product_url": "https://purityforgelabs.com/product/cjc-1295-ipamorelin-blend/",
+    "nominal_mass": "5 mg / 5 mg",
+    "nominal_mass_mg_total": 10,
+    "is_blend": true,
+    "components": [
+      {
+        "component": "CJC-1295 (without DAC)",
+        "nominal_mass_mg": 5,
+        "measured_fill_mass_mg": 6.54,
+        "measured_fill_pct_of_nominal": 130.8,
+        "measured_fill_pct_of_nominal_display": "130.80%",
+        "cas_number": null,
+        "cas_status": "not_listed",
+        "pubchem_cid": null,
+        "pubchem_cid_status": "not_listed",
+        "reference_note": "Database entries under the CJC-1295 name are inconsistent (some describe CJC-1295 with DAC), so no CAS number or PubChem CID is assigned."
+      },
+      {
+        "component": "Ipamorelin",
+        "nominal_mass_mg": 5,
+        "measured_fill_mass_mg": 5.75,
+        "measured_fill_pct_of_nominal": 115.0,
+        "measured_fill_pct_of_nominal_display": "115.00%",
+        "cas_number": "170851-70-4",
+        "cas_status": "confirmed",
+        "pubchem_cid": 9831659,
+        "pubchem_cid_status": "confirmed",
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/9831659"
+      }
+    ],
+    "cas_number": "CJC-1295 (without DAC): Not listed; Ipamorelin: 170851-70-4",
+    "pubchem_cid": null,
+    "lot_number": "PFL-CJC/IPA/5/5-2609-389",
+    "lot_record_file": "lots/PFL-CJC-IPA-5-5-2609-389.json",
+    "testing_laboratory": "Freedom Diagnostics",
+    "laboratory_report_id": "Puri2609100316",
+    "accession_number": "2609100316",
+    "verification_code_type": "Search Code",
+    "verification_code": "Puri2609100316",
+    "verification_url": "https://freedomdiagnosticstesting.com/search-for-your-coa-based-on-the-unique-accession-number/?code=Puri2609100316",
+    "verification_portal": "https://freedomdiagnosticstesting.com/search-for-your-coa-based-on-the-unique-accession-number/",
+    "sample_received_date": "2026-09-10",
+    "report_date": "2026-09-11",
+    "report_date_label": "Reported",
+    "reported_identity": "Ipamorelin/CJC-1295",
+    "identity_method": "LC-MS",
+    "purity_method": "HPLC-UV",
+    "analytical_method_summary": "RP-HPLC + LC-MS",
+    "reported_appearance": "White Lyophilized Powder",
+    "fentanyl_screen": {
+      "on_report": false,
+      "result": null,
+      "note": "The Freedom Diagnostics report has no fentanyl screen row. An absent row is not a negative result."
+    },
+    "tested_parameters": [
+      "identity (LC-MS)",
+      "purity (HPLC-UV)",
+      "net content (mg)",
+      "appearance"
+    ],
+    "rp_hplc_purity_pct": 99.8,
+    "rp_hplc_purity_display": "99.80%",
+    "purity_basis": "one value reported for the blend",
+    "measured_vial_fill_mass_mg": 12.29,
+    "measured_vial_fill_pct_of_nominal": 122.9,
+    "measured_vial_fill_pct_of_nominal_display": "122.90%",
+    "measured_vial_fill_basis": "sum of reported component masses",
+    "not_tested_in_current_panel": [
+      "endotoxin",
+      "sterility",
+      "heavy_metals",
+      "residual_solvents",
+      "karl_fischer_moisture",
+      "counter_ion_quantitation"
+    ],
+    "coa_pdf_url": "https://purityforgelabs.com/wp-content/uploads/pfl-coas-20260912/PFL-CJC-IPA-5-5-2609-389-Freedom-COA.pdf",
+    "coa_pdf_sha256": "378514d6a1a43627576a55fe71c6a374173c3cba70f792de63499216741a67bd",
+    "coa_summary_url": "https://purityforgelabs.com/coa-report/?c=CJC-1295%20%28Without%20DAC%29%20%2B%20Ipamorelin%20Blend&b=PFL-CJC%2FIPA%2F5%2F5-2609-389"
+  }
+}

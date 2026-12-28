@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Purity Forge Labs lot record PFL-BPC/TB/5/5-2609-359 (BPC-157 + TB-500 Blend)",
+  "isPartOf": {
+    "@id": "https://purityforgelabs.com/coas/#dataset"
+  },
+  "version": "2026.12.27",
+  "research_use_statement": "Research Use Only. Not for human or veterinary use. Not for human consumption.",
+  "record": {
+    "sku": "PF-BPCTB-5MG-5MG",
+    "product_name": "BPC-157 + TB-500 Blend",
+    "product_url": "https://purityforgelabs.com/product/bpc-157-tb-500-blend/",
+    "nominal_mass": "5 mg / 5 mg",
+    "nominal_mass_mg_total": 10,
+    "is_blend": true,
+    "components": [
+      {
+        "component": "BPC-157",
+        "nominal_mass_mg": 5,
+        "measured_fill_mass_mg": 5.73,
+        "measured_fill_pct_of_nominal": 114.6,
+        "measured_fill_pct_of_nominal_display": "114.60%",
+        "cas_number": "137525-51-0",
+        "cas_status": "confirmed",
+        "pubchem_cid": 9941957,
+        "pubchem_cid_status": "confirmed",
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/9941957"
+      },
+      {
+        "component": "Thymosin Beta-4",
+        "nominal_mass_mg": 5,
+        "measured_fill_mass_mg": 4.86,
+        "measured_fill_pct_of_nominal": 97.2,
+        "measured_fill_pct_of_nominal_display": "97.20%",
+        "cas_number": null,
+        "cas_status": "not_listed",
+        "pubchem_cid": null,
+        "pubchem_cid_status": "not_listed",
+        "reference_note": "No CAS number or PubChem CID is confirmed for the material as identified on the report (Thymosin Beta-4)."
+      }
+    ],
+    "cas_number": "BPC-157: 137525-51-0; Thymosin Beta-4: Not listed",
+    "pubchem_cid": null,
+    "lot_number": "PFL-BPC/TB/5/5-2609-359",
+    "lot_record_file": "lots/PFL-BPC-TB-5-5-2609-359.json",
+    "testing_laboratory": "Freedom Diagnostics",
+    "laboratory_report_id": "Puri2609100317",
+    "accession_number": "2609100317",
+    "verification_code_type": "Search Code",
+    "verification_code": "Puri2609100317",
+    "verification_url": "https://freedomdiagnosticstesting.com/search-for-your-coa-based-on-the-unique-accession-number/?code=Puri2609100317",
+    "verification_portal": "https://freedomdiagnosticstesting.com/search-for-your-coa-based-on-the-unique-accession-number/",
+    "sample_received_date": "2026-09-10",
+    "report_date": "2026-09-11",
+    "report_date_label": "Reported",
+    "reported_identity": "Thymosin Beta-4/BPC-157",
+    "identity_method": "LC-MS",
+    "purity_method": "HPLC-UV",
+    "analytical_method_summary": "RP-HPLC + LC-MS",
+    "reported_appearance": "White Lyophilized Powder",
+    "fentanyl_screen": {
+      "on_report": false,
+      "result": null,
+      "note": "The Freedom Diagnostics report has no fentanyl screen row. An absent row is not a negative result."
+    },
+    "tested_parameters": [
+      "identity (LC-MS)",
+      "purity (HPLC-UV)",
+      "net content (mg)",
+      "appearance"
+    ],
+    "rp_hplc_purity_pct": 99.39,
+    "rp_hplc_purity_display": "99.39%",
+    "purity_basis": "one value reported for the blend",
+    "measured_vial_fill_mass_mg": 10.59,
+    "measured_vial_fill_pct_of_nominal": 105.9,
+    "measured_vial_fill_pct_of_nominal_display": "105.90%",
+    "measured_vial_fill_basis": "sum of reported component masses",
+    "not_tested_in_current_panel": [
+      "endotoxin",
+      "sterility",
+      "heavy_metals",
+      "residual_solvents",
+      "karl_fischer_moisture",
+      "counter_ion_quantitation"
+    ],
+    "coa_pdf_url": "https://purityforgelabs.com/wp-content/uploads/pfl-coas-20260912/PFL-BPC-TB-5-5-2609-359-Freedom-COA.pdf",
+    "coa_pdf_sha256": "2307990924dbde54d835311c2e24ad105170b0477b2d9a17ae9ef868b1c3bd23",
+    "coa_summary_url": "https://purityforgelabs.com/coa-report/?c=BPC-157%20%2B%20TB-500%20Blend&b=PFL-BPC%2FTB%2F5%2F5-2609-359"
+  }
+}

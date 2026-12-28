@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Purity Forge Labs lot record PFL-SM20-2608-516 (Semaglutide)",
+  "isPartOf": {
+    "@id": "https://purityforgelabs.com/coas/#dataset"
+  },
+  "version": "2026.12.27",
+  "research_use_statement": "Research Use Only. Not for human or veterinary use. Not for human consumption.",
+  "record": {
+    "sku": "PF-SEMA-20MG",
+    "product_name": "Semaglutide",
+    "product_url": "https://purityforgelabs.com/product/semaglutide/",
+    "nominal_mass": "20 mg",
+    "nominal_mass_mg_total": 20,
+    "is_blend": false,
+    "components": [
+      {
+        "component": "Semaglutide",
+        "nominal_mass_mg": 20,
+        "measured_fill_mass_mg": 20.81,
+        "measured_fill_pct_of_nominal": 104.05,
+        "measured_fill_pct_of_nominal_display": "104.05%",
+        "cas_number": "910463-68-2",
+        "cas_status": "confirmed",
+        "pubchem_cid": 56843331,
+        "pubchem_cid_status": "confirmed",
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/56843331"
+      }
+    ],
+    "cas_number": "910463-68-2",
+    "pubchem_cid": 56843331,
+    "lot_number": "PFL-SM20-2608-516",
+    "lot_record_file": "lots/PFL-SM20-2608-516.json",
+    "testing_laboratory": "ILS Laboratories",
+    "laboratory_report_id": "COA-2026-B1PX6Z",
+    "verification_code_type": "Access Code",
+    "verification_code": "WT2KHQUP",
+    "verification_url": "https://portal.ils-lab.com/verify/rnz06DxQHpmuic7E",
+    "verification_portal": "https://portal.ils-lab.com/",
+    "analysis_date": "2026-08-29",
+    "report_date": "2026-08-29",
+    "report_date_label": "Issued",
+    "reported_identity": "Semaglutide (GLP-1)",
+    "identity_method": "HPLC retention-time comparison with a reference standard (HPLC-RTM)",
+    "purity_method": "RP-HPLC area normalization at 214 nm",
+    "analytical_method_summary": "RP-HPLC 214 nm + 50 ng/mL fentanyl immunoassay",
+    "reported_appearance": "Good",
+    "fentanyl_screen": {
+      "on_report": true,
+      "method": "Immunoassay, 50 ng/mL cutoff",
+      "result": "Not Detected"
+    },
+    "tested_parameters": [
+      "identity (HPLC retention-time match)",
+      "peptide purity (RP-HPLC, 214 nm)",
+      "net peptide content (mg)",
+      "fentanyl screen (immunoassay, 50 ng/mL cutoff)"
+    ],
+    "rp_hplc_purity_pct": 99.85,
+    "rp_hplc_purity_display": "99.85%",
+    "purity_basis": "reported for the sample",
+    "measured_vial_fill_mass_mg": 20.81,
+    "measured_vial_fill_pct_of_nominal": 104.05,
+    "measured_vial_fill_pct_of_nominal_display": "104.05%",
+    "measured_vial_fill_basis": "reported net content",
+    "not_tested_in_current_panel": [
+      "endotoxin",
+      "sterility",
+      "heavy_metals",
+      "residual_solvents",
+      "karl_fischer_moisture",
+      "counter_ion_quantitation"
+    ],
+    "coa_pdf_url": "https://purityforgelabs.com/wp-content/uploads/pfl-coas-20260912/PFL-SM20-2608-516-ILS-COA.pdf",
+    "coa_pdf_sha256": "6019e0c10e239b686847e33d0eb0b1e0af860fd71585eb649e3248f8c461ed6c",
+    "coa_summary_url": "https://purityforgelabs.com/coa-report/?c=Semaglutide&b=PFL-SM20-2608-516"
+  }
+}

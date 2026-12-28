@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Purity Forge Labs lot record PFL-MOTS20-2609-882 (MOTS-C)",
+  "isPartOf": {
+    "@id": "https://purityforgelabs.com/coas/#dataset"
+  },
+  "version": "2026.12.27",
+  "research_use_statement": "Research Use Only. Not for human or veterinary use. Not for human consumption.",
+  "record": {
+    "sku": "PF-MOTSC-20MG",
+    "product_name": "MOTS-C",
+    "product_url": "https://purityforgelabs.com/product/mots-c/",
+    "nominal_mass": "20 mg",
+    "nominal_mass_mg_total": 20,
+    "is_blend": false,
+    "components": [
+      {
+        "component": "MOTS-C",
+        "nominal_mass_mg": 20,
+        "measured_fill_mass_mg": 23.71,
+        "measured_fill_pct_of_nominal": 118.55,
+        "measured_fill_pct_of_nominal_display": "118.55%",
+        "cas_number": "1627580-64-6",
+        "cas_status": "confirmed",
+        "pubchem_cid": 146675088,
+        "pubchem_cid_status": "confirmed",
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/146675088"
+      }
+    ],
+    "cas_number": "1627580-64-6",
+    "pubchem_cid": 146675088,
+    "lot_number": "PFL-MOTS20-2609-882",
+    "lot_record_file": "lots/PFL-MOTS20-2609-882.json",
+    "testing_laboratory": "Freedom Diagnostics",
+    "laboratory_report_id": "Puri2609100313",
+    "accession_number": "2609100313",
+    "verification_code_type": "Search Code",
+    "verification_code": "Puri2609100313",
+    "verification_url": "https://freedomdiagnosticstesting.com/search-for-your-coa-based-on-the-unique-accession-number/?code=Puri2609100313",
+    "verification_portal": "https://freedomdiagnosticstesting.com/search-for-your-coa-based-on-the-unique-accession-number/",
+    "sample_received_date": "2026-09-10",
+    "report_date": "2026-09-11",
+    "report_date_label": "Reported",
+    "reported_identity": "MOTS-C",
+    "identity_method": "LC-MS",
+    "purity_method": "HPLC-UV",
+    "analytical_method_summary": "RP-HPLC + LC-MS",
+    "reported_appearance": "White Lyophilized Powder",
+    "fentanyl_screen": {
+      "on_report": false,
+      "result": null,
+      "note": "The Freedom Diagnostics report has no fentanyl screen row. An absent row is not a negative result."
+    },
+    "tested_parameters": [
+      "identity (LC-MS)",
+      "purity (HPLC-UV)",
+      "net content (mg)",
+      "appearance"
+    ],
+    "rp_hplc_purity_pct": 99.53,
+    "rp_hplc_purity_display": "99.53%",
+    "purity_basis": "reported for the sample",
+    "measured_vial_fill_mass_mg": 23.71,
+    "measured_vial_fill_pct_of_nominal": 118.55,
+    "measured_vial_fill_pct_of_nominal_display": "118.55%",
+    "measured_vial_fill_basis": "reported net content",
+    "not_tested_in_current_panel": [
+      "endotoxin",
+      "sterility",
+      "heavy_metals",
+      "residual_solvents",
+      "karl_fischer_moisture",
+      "counter_ion_quantitation"
+    ],
+    "coa_pdf_url": "https://purityforgelabs.com/wp-content/uploads/pfl-coas-20260912/PFL-MOTS20-2609-882-Freedom-COA.pdf",
+    "coa_pdf_sha256": "7701227f98e51ba1edcf03f2d1ca4d653f78d39d2bb55a443ed00680e51ca38a",
+    "coa_summary_url": "https://purityforgelabs.com/coa-report/?c=MOTS-C&b=PFL-MOTS20-2609-882"
+  }
+}
