@@ -1,0 +1,783 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://purityforgelabs.com/coas/schema.json",
+  "title": "Purity Forge Labs open lot-specific COA dataset",
+  "description": "Schema for coas.json (the master dataset) and for each lots/<lot>.json record file.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/masterDataset"
+    },
+    {
+      "$ref": "#/$defs/lotFile"
+    }
+  ],
+  "$defs": {
+    "isoDate": {
+      "type": "string",
+      "pattern": "^20\\d{2}-\\d{2}-\\d{2}$"
+    },
+    "httpsUrl": {
+      "type": "string",
+      "pattern": "^https://"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "notTested": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "endotoxin",
+          "sterility",
+          "heavy_metals",
+          "residual_solvents",
+          "karl_fischer_moisture",
+          "counter_ion_quantitation"
+        ]
+      }
+    },
+    "component": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "component",
+        "nominal_mass_mg",
+        "measured_fill_mass_mg",
+        "measured_fill_pct_of_nominal",
+        "measured_fill_pct_of_nominal_display",
+        "cas_number",
+        "cas_status",
+        "pubchem_cid",
+        "pubchem_cid_status"
+      ],
+      "properties": {
+        "component": {
+          "type": "string",
+          "minLength": 1
+        },
+        "nominal_mass_mg": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "measured_fill_mass_mg": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "measured_fill_pct_of_nominal": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "measured_fill_pct_of_nominal_display": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d{2}%$"
+        },
+        "cas_number": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{2,7}-\\d{2}-\\d$"
+        },
+        "cas_status": {
+          "enum": [
+            "confirmed",
+            "not_listed"
+          ]
+        },
+        "pubchem_cid": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "pubchem_cid_status": {
+          "enum": [
+            "confirmed",
+            "not_listed",
+            "no_single_cid_assigned"
+          ]
+        },
+        "pubchem_url": {
+          "$ref": "#/$defs/httpsUrl"
+        },
+        "reference_note": {
+          "type": "string"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "cas_status": {
+                "const": "confirmed"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "cas_number": {
+                "type": "string"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "cas_number": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "pubchem_cid_status": {
+                "const": "confirmed"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "pubchem_url"
+            ],
+            "properties": {
+              "pubchem_cid": {
+                "type": "integer"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "pubchem_cid": {
+                "type": "null"
+              }
+            },
+            "not": {
+              "required": [
+                "pubchem_url"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sku",
+        "product_name",
+        "product_url",
+        "nominal_mass",
+        "nominal_mass_mg_total",
+        "is_blend",
+        "components",
+        "cas_number",
+        "pubchem_cid",
+        "lot_number",
+        "lot_record_file",
+        "testing_laboratory",
+        "laboratory_report_id",
+        "verification_code_type",
+        "verification_code",
+        "verification_url",
+        "verification_portal",
+        "report_date",
+        "report_date_label",
+        "reported_identity",
+        "identity_method",
+        "purity_method",
+        "analytical_method_summary",
+        "reported_appearance",
+        "fentanyl_screen",
+        "tested_parameters",
+        "rp_hplc_purity_pct",
+        "rp_hplc_purity_display",
+        "purity_basis",
+        "measured_vial_fill_mass_mg",
+        "measured_vial_fill_pct_of_nominal",
+        "measured_vial_fill_pct_of_nominal_display",
+        "measured_vial_fill_basis",
+        "not_tested_in_current_panel",
+        "coa_pdf_url",
+        "coa_pdf_sha256",
+        "coa_summary_url"
+      ],
+      "properties": {
+        "sku": {
+          "type": "string",
+          "pattern": "^PF-[A-Z0-9-]+$"
+        },
+        "product_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "product_url": {
+          "type": "string",
+          "pattern": "^https://purityforgelabs\\.com/product/[a-z0-9-]+/$"
+        },
+        "nominal_mass": {
+          "type": "string",
+          "pattern": "^\\d+ mg( / \\d+ mg)?$"
+        },
+        "nominal_mass_mg_total": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "is_blend": {
+          "type": "boolean"
+        },
+        "components": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 2,
+          "items": {
+            "$ref": "#/$defs/component"
+          }
+        },
+        "cas_number": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pubchem_cid": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "lot_number": {
+          "type": "string",
+          "pattern": "^PFL-[A-Z0-9/-]+$"
+        },
+        "lot_record_file": {
+          "type": "string",
+          "pattern": "^lots/PFL-[A-Za-z0-9-]+\\.json$"
+        },
+        "testing_laboratory": {
+          "enum": [
+            "Freedom Diagnostics",
+            "ILS Laboratories"
+          ]
+        },
+        "laboratory_report_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "accession_number": {
+          "type": "string",
+          "pattern": "^\\d+$"
+        },
+        "verification_code_type": {
+          "enum": [
+            "Search Code",
+            "Access Code"
+          ]
+        },
+        "verification_code": {
+          "type": "string",
+          "minLength": 6
+        },
+        "verification_url": {
+          "$ref": "#/$defs/httpsUrl"
+        },
+        "verification_portal": {
+          "$ref": "#/$defs/httpsUrl"
+        },
+        "sample_received_date": {
+          "$ref": "#/$defs/isoDate"
+        },
+        "analysis_date": {
+          "$ref": "#/$defs/isoDate"
+        },
+        "report_date": {
+          "$ref": "#/$defs/isoDate"
+        },
+        "report_date_label": {
+          "enum": [
+            "Reported",
+            "Issued"
+          ]
+        },
+        "reported_identity": {
+          "type": "string",
+          "minLength": 1
+        },
+        "identity_method": {
+          "type": "string"
+        },
+        "purity_method": {
+          "type": "string"
+        },
+        "analytical_method_summary": {
+          "enum": [
+            "RP-HPLC + LC-MS",
+            "RP-HPLC 214 nm + 50 ng/mL fentanyl immunoassay"
+          ]
+        },
+        "reported_appearance": {
+          "type": "string"
+        },
+        "fentanyl_screen": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "on_report",
+            "result"
+          ],
+          "properties": {
+            "on_report": {
+              "type": "boolean"
+            },
+            "method": {
+              "const": "Immunoassay, 50 ng/mL cutoff"
+            },
+            "result": {
+              "enum": [
+                "Not Detected",
+                "Detected",
+                null
+              ]
+            },
+            "note": {
+              "type": "string"
+            }
+          }
+        },
+        "tested_parameters": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "rp_hplc_purity_pct": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "rp_hplc_purity_display": {
+          "type": "string",
+          "pattern": "^\\d{2}\\.\\d{2}%$"
+        },
+        "purity_basis": {
+          "type": "string"
+        },
+        "measured_vial_fill_mass_mg": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "measured_vial_fill_pct_of_nominal": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "measured_vial_fill_pct_of_nominal_display": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d{2}%$"
+        },
+        "measured_vial_fill_basis": {
+          "type": "string"
+        },
+        "not_tested_in_current_panel": {
+          "$ref": "#/$defs/notTested"
+        },
+        "coa_pdf_url": {
+          "type": "string",
+          "pattern": "^https://purityforgelabs\\.com/wp-content/uploads/.+\\.pdf$"
+        },
+        "coa_pdf_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "coa_summary_url": {
+          "type": "string",
+          "pattern": "^https://purityforgelabs\\.com/coa-report/\\?"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "testing_laboratory": {
+                "const": "Freedom Diagnostics"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "accession_number",
+              "sample_received_date"
+            ],
+            "properties": {
+              "analytical_method_summary": {
+                "const": "RP-HPLC + LC-MS"
+              },
+              "verification_code_type": {
+                "const": "Search Code"
+              },
+              "report_date_label": {
+                "const": "Reported"
+              },
+              "fentanyl_screen": {
+                "properties": {
+                  "on_report": {
+                    "const": false
+                  },
+                  "result": {
+                    "type": "null"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "testing_laboratory": {
+                "const": "ILS Laboratories"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "analysis_date"
+            ],
+            "not": {
+              "required": [
+                "accession_number"
+              ]
+            },
+            "properties": {
+              "analytical_method_summary": {
+                "const": "RP-HPLC 214 nm + 50 ng/mL fentanyl immunoassay"
+              },
+              "verification_code_type": {
+                "const": "Access Code"
+              },
+              "report_date_label": {
+                "const": "Issued"
+              },
+              "fentanyl_screen": {
+                "required": [
+                  "method"
+                ],
+                "properties": {
+                  "on_report": {
+                    "const": true
+                  },
+                  "result": {
+                    "enum": [
+                      "Not Detected",
+                      "Detected"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "is_blend": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "components": {
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "pubchem_cid": {
+                "type": "null"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "components": {
+                "minItems": 1,
+                "maxItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "organization": {
+      "type": "object",
+      "required": [
+        "@type",
+        "name"
+      ],
+      "properties": {
+        "@type": {
+          "const": "Organization"
+        },
+        "@id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "legalName": {
+          "type": "string"
+        },
+        "url": {
+          "$ref": "#/$defs/httpsUrl"
+        },
+        "email": {
+          "const": "support@purityforgelabs.com"
+        },
+        "telephone": {
+          "const": "+1-305-423-9893"
+        },
+        "address": {
+          "type": "object",
+          "required": [
+            "streetAddress",
+            "addressLocality",
+            "addressRegion",
+            "postalCode",
+            "addressCountry"
+          ],
+          "properties": {
+            "@type": {
+              "const": "PostalAddress"
+            },
+            "streetAddress": {
+              "const": "12973 SW 112 Street, Unit 147"
+            },
+            "addressLocality": {
+              "const": "Miami"
+            },
+            "addressRegion": {
+              "const": "FL"
+            },
+            "postalCode": {
+              "const": "33186"
+            },
+            "addressCountry": {
+              "const": "US"
+            }
+          }
+        }
+      }
+    },
+    "masterDataset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "@context",
+        "@type",
+        "@id",
+        "name",
+        "description",
+        "version",
+        "dateModified",
+        "url",
+        "creator",
+        "distribution",
+        "records",
+        "summary",
+        "research_use_statement"
+      ],
+      "properties": {
+        "@context": {
+          "const": "https://schema.org"
+        },
+        "@type": {
+          "const": "Dataset"
+        },
+        "@id": {
+          "const": "https://purityforgelabs.com/coas/#dataset"
+        },
+        "name": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "dateModified": {
+          "$ref": "#/$defs/isoDate"
+        },
+        "url": {
+          "const": "https://purityforgelabs.com/coas/"
+        },
+        "isAccessibleForFree": {
+          "type": "boolean"
+        },
+        "creator": {
+          "$ref": "#/$defs/organization"
+        },
+        "publisher": {
+          "$ref": "#/$defs/organization"
+        },
+        "keywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "measurementTechnique": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "variableMeasured": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "distribution": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": [
+              "@type",
+              "encodingFormat",
+              "contentUrl"
+            ],
+            "properties": {
+              "@type": {
+                "const": "DataDownload"
+              },
+              "name": {
+                "type": "string"
+              },
+              "encodingFormat": {
+                "enum": [
+                  "application/json",
+                  "text/csv"
+                ]
+              },
+              "contentUrl": {
+                "$ref": "#/$defs/httpsUrl"
+              }
+            }
+          }
+        },
+        "isBasedOn": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/httpsUrl"
+          }
+        },
+        "license_note": {
+          "type": "string"
+        },
+        "research_use_statement": {
+          "type": "string"
+        },
+        "report_scope": {
+          "type": "string"
+        },
+        "reference_identifier_note": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "object",
+          "required": [
+            "sku_count",
+            "lots_with_public_coa",
+            "freedom_diagnostics_reports",
+            "ils_laboratories_reports",
+            "min_reported_purity_pct",
+            "max_reported_purity_pct",
+            "snapshot_date"
+          ],
+          "properties": {
+            "sku_count": {
+              "const": 11
+            },
+            "lots_with_public_coa": {
+              "const": 11
+            },
+            "freedom_diagnostics_reports": {
+              "const": 7
+            },
+            "ils_laboratories_reports": {
+              "const": 4
+            },
+            "min_reported_purity_pct": {
+              "type": "number"
+            },
+            "max_reported_purity_pct": {
+              "type": "number"
+            },
+            "snapshot_date": {
+              "$ref": "#/$defs/isoDate"
+            }
+          }
+        },
+        "records": {
+          "type": "array",
+          "minItems": 11,
+          "maxItems": 11,
+          "items": {
+            "$ref": "#/$defs/record"
+          }
+        }
+      }
+    },
+    "lotFile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "@context",
+        "@type",
+        "name",
+        "isPartOf",
+        "version",
+        "research_use_statement",
+        "record"
+      ],
+      "properties": {
+        "@context": {
+          "const": "https://schema.org"
+        },
+        "@type": {
+          "const": "Dataset"
+        },
+        "name": {
+          "type": "string"
+        },
+        "isPartOf": {
+          "type": "object",
+          "required": [
+            "@id"
+          ],
+          "properties": {
+            "@id": {
+              "const": "https://purityforgelabs.com/coas/#dataset"
+            }
+          }
+        },
+        "version": {
+          "type": "string"
+        },
+        "research_use_statement": {
+          "type": "string"
+        },
+        "record": {
+          "$ref": "#/$defs/record"
+        }
+      }
+    }
+  }
+}

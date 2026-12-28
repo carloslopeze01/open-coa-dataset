@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Purity Forge Labs open lot-specific certificate of analysis (COA) dataset"
+type: dataset
+version: "2026.12.27"
+date-released: "2026-12-27"
+abstract: "Lot-specific third-party analytical results for the 11 research-use-only products listed by Purity Forge Labs. Seven lots were reported by Freedom Diagnostics and four by ILS Laboratories. Each record links the original laboratory PDF, its SHA-256 checksum, and the issuing laboratory's verification page. Research Use Only."
+authors:
+  - name: "Purity Forge Labs"
+    alias: "Purity Forge LLC"
+    website: "https://purityforgelabs.com/"
+    city: "Miami"
+    country: "US"
+url: "https://purityforgelabs.com/coas/"
+keywords:
+  - certificate of analysis
+  - COA
+  - research peptides
+  - RP-HPLC
+  - LC-MS
+  - net peptide content
+  - lot verification
+  - research use only
+license: CC-BY-4.0
